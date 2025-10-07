@@ -1,0 +1,52 @@
+[
+{
+  "directory": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/build",
+  "command": "/usr/bin/g++  -I/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/include -g -std=gnu++14 -o CMakeFiles/semestralka.dir/src/Canvas.cpp.o -c /mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Canvas.cpp",
+  "file": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Canvas.cpp"
+},
+{
+  "directory": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/build",
+  "command": "/usr/bin/g++  -I/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/include -g -std=gnu++14 -o CMakeFiles/semestralka.dir/src/Circle.cpp.o -c /mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Circle.cpp",
+  "file": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Circle.cpp"
+},
+{
+  "directory": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/build",
+  "command": "/usr/bin/g++  -I/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/include -g -std=gnu++14 -o CMakeFiles/semestralka.dir/src/Line.cpp.o -c /mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Line.cpp",
+  "file": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Line.cpp"
+},
+{
+  "directory": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/build",
+  "command": "/usr/bin/g++  -I/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/include -g -std=gnu++14 -o CMakeFiles/semestralka.dir/src/PGMFile.cpp.o -c /mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/PGMFile.cpp",
+  "file": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/PGMFile.cpp"
+},
+{
+  "directory": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/build",
+  "command": "/usr/bin/g++  -I/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/include -g -std=gnu++14 -o CMakeFiles/semestralka.dir/src/Parser.cpp.o -c /mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Parser.cpp",
+  "file": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Parser.cpp"
+},
+{
+  "directory": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/build",
+  "command": "/usr/bin/g++  -I/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/include -g -std=gnu++14 -o CMakeFiles/semestralka.dir/src/Rectangle.cpp.o -c /mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Rectangle.cpp",
+  "file": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Rectangle.cpp"
+},
+{
+  "directory": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/build",
+  "command": "/usr/bin/g++  -I/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/include -g -std=gnu++14 -o CMakeFiles/semestralka.dir/src/Rotate.cpp.o -c /mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Rotate.cpp",
+  "file": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Rotate.cpp"
+},
+{
+  "directory": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/build",
+  "command": "/usr/bin/g++  -I/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/include -g -std=gnu++14 -o CMakeFiles/semestralka.dir/src/Scale.cpp.o -c /mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Scale.cpp",
+  "file": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Scale.cpp"
+},
+{
+  "directory": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/build",
+  "command": "/usr/bin/g++  -I/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/include -g -std=gnu++14 -o CMakeFiles/semestralka.dir/src/Translate.cpp.o -c /mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Translate.cpp",
+  "file": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/Translate.cpp"
+},
+{
+  "directory": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/build",
+  "command": "/usr/bin/g++  -I/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/include -g -std=gnu++14 -o CMakeFiles/semestralka.dir/src/main.cpp.o -c /mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/main.cpp",
+  "file": "/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/src/main.cpp"
+}
+]

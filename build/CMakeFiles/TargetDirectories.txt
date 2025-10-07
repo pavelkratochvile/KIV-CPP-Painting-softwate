@@ -1,0 +1,3 @@
+/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/build/CMakeFiles/semestralka.dir
+/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/pavel/Documents/ZS_25-26/CPP/Semetrální-práce/build/CMakeFiles/rebuild_cache.dir
